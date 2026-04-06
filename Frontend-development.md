@@ -70,7 +70,7 @@ Create a `web/.env.local` file (gitignored) to override defaults:
 VITE_API_BASE_URL=https://staging.api.contentcontrol.center
 ```
 
-### Updating the backend
+# Updating the backend
 
 When a new version of the API is released, pull the updated image and restart:
 
