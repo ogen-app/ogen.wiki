@@ -4,9 +4,9 @@ Let's keep in mind that Content Control center is a standalone application, desi
 
 After initial application setup will be finished, this field will be set to `true`. 
 
-State of this field indicates what CRUD endpoints will be unprotected on a stage of application setup. After it will be set to `true`, every single endpoint will be protected by authentification.
+State of this field indicates what CRUD endpoints will be unprotected on a stage of application setup. After it will be set to `true`, every single endpoint will be protected by authentication.
 
-### setup_complete Attribute Utilisation Logic
+All this logic can be depicted by following sequence diagram:
 
 ```mermaid
 sequenceDiagram
