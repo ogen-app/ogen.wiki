@@ -1,4 +1,12 @@
-## Settings > setup_complete Attribute Utilisation Logic
+# Objectives
+
+Let's keep in mind that Content Control center is a standalone application, designed for installing on premise. By default it is shipped with minimal number of pre-populated values. `setup_complete` field in `settings` table is one of them. It's set to `false`.
+
+After initial application setup will be finished, this field will be set to `true`. 
+
+State of this field indicates what CRUD endpoints will be unprotected on a stage of application setup. After it will be set to `true`, every single endpoint will be protected by authentification.
+
+### setup_complete Attribute Utilisation Logic
 
 ```mermaid
 sequenceDiagram
