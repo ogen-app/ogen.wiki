@@ -2,7 +2,7 @@
 
 Let's keep in mind that Content Control center is a standalone application, designed for installing on premise. 
 
-## setup_complete attribute ib settings
+## setup_complete attribute in settings
 
 By default it is shipped with minimal number of pre-populated values. `setup_complete` field in `settings` table is one of them. It's set to `false`.
 
