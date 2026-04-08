@@ -35,9 +35,9 @@ This downloads the pre-built Go API image from Docker Hub. You only need to repe
 docker compose up
 ```
 
-Open **http://localhost:5173** in your browser. The app will hot-reload automatically every time you save a file under `web/src/`.
+Open **http://localhost:9002** in your browser. The app will hot-reload automatically every time you save a file under `web/src/`.
 
-> **First start** takes a moment while `npm install` runs inside the container. Subsequent starts are fast because `node_modules` is cached in the Docker volume.
+> **First start** takes a moment while `pnpm install` runs inside the container. Subsequent starts are fast because `node_modules` is cached in the Docker volume.
 
 ## 4. Stop the environment
 
